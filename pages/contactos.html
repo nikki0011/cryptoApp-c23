@@ -73,19 +73,47 @@
       </nav>
     </header>
     <main>
-      <h1 class="text-center py-3 bg-info-subtle mb-0">Contactanos</h1>
-      <div class="container-fluid bg-info-subtle ">
-        <div class="row mx-1">
-          <div class="col-12 mb-4 mb-md-0 ">
+      <h1 class="text-center py-3 bg-primary-subtle mb-0">Contacto</h1>
+      <div class="container-fluid my-3">
+        <div class="row mx-md-2 ">
+          <div class="col-12 col-md-6 mb-4 mb-md-0 ">
             <form action="">
+                <div>
+                <label for="name" class="form-label"
+                  >Nombre y apellido *:</label
+                >
+                <input
+                  type="name"
+                  class="form-control mb-3"
+                  id="name"
+                  placeholder="Juan Perez"
+                  maxlength="60"
+                  minlength="1"
+                  required
+                />
+              </div>
               <div>
                 <label for="email" class="form-label"
-                  >Correo Electrónico:</label
+                  >Email * :</label
                 >
                 <input
                   type="email"
-                  class="form-control"
+                  class="form-control mb-3"
                   id="email"
+                  placeholder="Juanperez@mail.com"
+                  maxlength="60"
+                  minlength="1"
+                  required
+                />
+              </div>
+              <div>
+                <label for="telefono" class="form-label"
+                  >Telefono:</label
+                >
+                <input
+                  type="tel"
+                  class="form-control mb-3"
+                  id="telefono"
                   placeholder="Ingrese su correo electrónico"
                   maxlength="60"
                   minlength="1"
@@ -93,7 +121,7 @@
                 />
               </div>
               <div class="mb-3">
-                <label for="mensaje" class="form-label">Mensaje:</label>
+                <label for="mensaje" class="form-label">ingrese su consulta *:</label>
                 <textarea
                   class="form-control"
                   id="mensaje"
@@ -104,6 +132,7 @@
                   required
                 ></textarea>
               </div>
+              <p>Los campos con (*) son obligarios</p>
               <div class="mb-3 form-check">
                 <input
                   type="checkbox"
@@ -113,10 +142,10 @@
                 />
                 <label class="form-check-label" for="check">Check me out</label>
               </div>
-              <button type="submit" class="btn btn-primary">Submit</button>
+              <button type="submit" class="btn btn-primary">Enviar</button>
             </form>
             </div>
-            <div class="col-12">
+            <div class="col-12 col-md-6 d-flex align-baseline">
               <iframe
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3332.778676703885!2d-63.72481326058318!3d-33.350731492521575!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x95ce5d665b8ad671%3A0xeb242233e6dbdda!2sTu%20sandwich!5e0!3m2!1ses-419!2sar!4v1769539927032!5m2!1ses-419!2sar"
                 width="600"
