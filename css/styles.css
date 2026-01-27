@@ -21,55 +21,7 @@ main{
   font-style: normal;
 }
 
-/* * footer */
 
-@media (width>=768px){
-body{
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-}
-
-main{
-    flex-grow:1;
-}
-    
-    .position-app-store{
-        position:relative;
-        left: -50%;
-        bottom: 2.8rem;
-    }
-
-    .position-google-play{
-        position: relative;
-        left: -55%;
-        bottom: -2.8rem;
-    }
-}
-
-@media (width>=998px){
-    body{
-    display: flex;
-    flex-direction: column;
-    min-height: 100vh;
-}
-
-main{
-    flex-grow:1;
-}
-    .position-app-store{
-        position: relative;
-        left: -8%;
-        bottom: -32%;
-        
-    }
-
-    .position-google-play{
-        position: relative;
-        left: -24.6%;
-        bottom: -65%;
-    }
-}
 
 /* @media (prefers-color-scheme: dark){
     .nav-styles{
