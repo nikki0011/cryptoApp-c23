@@ -22,9 +22,18 @@ main{
 }
 
 
+@media (width>=768px){
 
-/* @media (prefers-color-scheme: dark){
-    .nav-styles{
-        background-color: #031633;
+    .img-carousel{
+        height: 450px;
+        object-fit: cover;
     }
-} */
+}
+
+@media (width>=992px){
+    
+.img-carousel{
+        height: 500px;
+    }
+}
+
