@@ -21,6 +21,9 @@ main {
   font-style: normal;
 }
 
+.carousel-control-prev, .carousel-control-next{
+    filter: invert(0);
+}
 
 @media (width>=768px){
 
@@ -28,9 +31,8 @@ main {
         height: 450px;
         object-fit: cover;
     }
-.carousel-control-prev, .carousel-control-next{
-    filter: invert(0);
-}
+
+
 }
 
 @media (width>=768px) {
